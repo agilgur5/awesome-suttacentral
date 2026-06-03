@@ -19,6 +19,7 @@ If you have something awesome to add, let us know. If not, why not make somethin
 - [Reading Faithfully](https://readingfaithfully.org/): reading guides and help with Suttas. Extra awesome: includes Pali/English epubs!
 - [A Sutta a Day](https://daily.readingfaithfully.org/): sign up with Reading Faithfully for Dhamma in your Inbox.
 - [Random Sutta](https://r.readingfaithfully.org/): get a random sutta.
+  - [Công cụ chọn Kinh ngẫu nhiên](https://buddhanussati.github.io/randomsuttavietnamese/): Vietnamese version of Random Sutta.
 - [Book Builder](https://build.readingfaithfully.org/) Create an HTML file of a complete book from SuttaCentral data.
 - [Anthology Builder](https://anthology.readingfaithfully.org/) Create an HTML file of a custom list of suttas from SuttaCentral data.
 - [Sutta Differ](https://diff.readingfaithfully.org/?lang=en) Compare two very similar suttas to see what is different.
